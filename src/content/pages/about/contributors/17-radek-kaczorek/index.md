@@ -9,6 +9,6 @@ order: 9
 
 Radek is the lead developer of [**Astroberry OS**](https://astroberry.io) (formerly known as Astroberry Server) which is a free and open-source operating system for Raspberry Pi for controlling astronomy equipment supported by INDI.
 
-He is also a developer of various INDI drivers such as GPSD, Weather MQTT, Astroberry DIY (focuser, relays), Quantum Filter Wheel and contributtor to many other drivers.
+He is also a developer of various INDI drivers such as GPSD, Weather MQTT, Astroberry DIY (focuser, relays), Quantum Filter Wheel and contributor to many other drivers.
 
-He'ss an astrophotographer, technology enthusiast and open-source community contributor.
+He's an astrophotographer, technology enthusiast and open-source contributor since the dawn of time.
